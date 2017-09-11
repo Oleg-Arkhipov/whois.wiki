@@ -7,18 +7,18 @@
 * Expiration date
 * Name servers
 * Registrar:
-* * Name
-* * URL
-* * Abuse email
-* * Abuse phone
+  * Name
+  * URL
+  * Abuse email
+  * Abuse phone
 * Registrant:
-* * Name
-* * Organization
-* * Street
-* * City
-* * State
-* * Postal code
-* * Country
-* * Phone (+extension)
-* * Fax (+extension)
-* * Email
+  * Name
+  * Organization
+  * Street
+  * City
+  * State
+  * Postal code
+  * Country
+  * Phone (+extension)
+  * Fax (+extension)
+  * Email
